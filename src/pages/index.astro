@@ -1,0 +1,23 @@
+---
+import "@/styles/global.css";
+import Connect from "@/components/connect";
+import Chart from "@/components/chart";
+---
+
+<html lang="hu">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>AS7341</title>
+  </head>
+  <body class="p-4 flex items-center flex-col gap-2">
+    <header class="w-full">
+      <Connect client:load />
+    </header>
+    <div class="w-[70vw] h-full">
+      <Chart client:load />
+    </div>
+  </body>
+</html>
